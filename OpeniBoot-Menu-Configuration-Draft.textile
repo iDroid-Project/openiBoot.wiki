@@ -6,6 +6,8 @@ Type - Specifies how oib should handle the boot option, current options are: cha
 
 Title - Allows user to name things what they like especially useful for say a debug mode of one OS
 
+img3image - If chainloading it specifies the Magic fourcCC for the image to be chainloaded
+
 opib-options - Sets total so menu_setup knows how many options to allocate then scan the nvram for
 
 Sample configuration file:
@@ -17,6 +19,7 @@ opib-options = 4
 opib-1-title = iOS
 opib-1-type = chainload
 opib-1-uid = 1
+opib-1-img3image = ibox
 
 opib-2-title = iDroid
 opib-2-type = linux
