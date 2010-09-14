@@ -1,4 +1,4 @@
-UID - Universal ID. This _never_ changes. It is unique to a distro and is expansible for new distros. Current options are: 0 - Unknown/Undefined/Other, 1 - Console, 2 - iOS, 3 - iDroid, 4 - iX, 5 - Fedora port
+UID - Universal ID. This _never_ changes. It is unique to a distro and is expansible for new distros. Current options are: 0 - Unknown/Undefined/Other, 1 - Console, 2 - iOS, 3 - iDroid, 4 - iX, 5 - Fedora port, 6 - Power off functionality
 
 UID matching is done with the theme file, thus it doesn't matter what order images are in in the menutheme.bin as each will be tagged with a UID. If a UID can't be matched a generic OtherOS image is picked with UID 0. UID 0 can be used for as many options as needed. Initially iX will probably load this for example.
 
@@ -7,6 +7,7 @@ Type - Specifies how oib should handle the boot option, current options are: cha
 #define CHAINLOAD 1
 #define CONSOLE 2
 #define LINUX 3
+#define POWEROFF 4
 
 Title - Allows user to name things what they like especially useful for say a debug mode of one OS
 
@@ -42,6 +43,11 @@ opib-flags-3 = console=tty root=/dev/ram0 init=/init rw
 opib-title-4 = Console
 opib-type-4 = console
 opib-uid-4 = 2
+
+opib-title-5 = Power Off
+opib-type-5 = poweroff
+opib-uid-5 = 6
+
 
 
 
