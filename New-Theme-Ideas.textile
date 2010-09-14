@@ -6,4 +6,4 @@ First draft of first idea:
 !http://idroid.nickpack.com/openiBoot/theme-mockups/oib-somegloss.png! !http://idroid.nickpack.com/openiBoot/theme-mockups/oib.png! !http://idroid.nickpack.com/openiBoot/theme-mockups/oib-nogloss.png! 
 
 Second Idea first draft:
-!http://idroid.nickpack.com/openiBoot/theme-mockups/oib2.png!
+!http://idroid.nickpack.com/openiBoot/theme-mockups/oib2.png! !http://idroid.nickpack.com/openiBoot/theme-mockups/oib2-clock.png! !http://idroid.nickpack.com/openiBoot/theme-mockups/oib2-clockbg.png!
