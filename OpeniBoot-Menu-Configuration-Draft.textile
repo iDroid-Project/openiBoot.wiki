@@ -19,33 +19,33 @@ Sample configuration file:
 
 opib-default-os = 1
 opib-menu-timeout = 10000
-opib-options = 4
+opib-options = 5
 
 opib-title-1 = iOS
-opib-type-1 = chainload
+opib-type-1 = 1
 opib-uid-1 = 1
 opib-img3image-1 = ibox
 
 opib-title-2 = iDroid
-opib-type-2 = linux
+opib-type-2 = 3
 opib-uid-2 = 3
 opib-kernel-2 = /iDroid/zImage
 opib-ramdisk-2 = /iDroid/android.img.gz
 opib-flags-2 = console=tty root=/dev/ram0 init=/init rw
 
 opib-title-3 = iX
-opib-type-3 = linux
+opib-type-3 = 3
 opib-uid-3 = 4
 opib-kernel-3 = /iX/zImage
 opib-ramdisk-3 = /iX/initrd.img.gz
 opib-flags-3 = console=tty root=/dev/ram0 init=/init rw
 
 opib-title-4 = Console
-opib-type-4 = console
+opib-type-4 = 2
 opib-uid-4 = 2
 
 opib-title-5 = Power Off
-opib-type-5 = poweroff
+opib-type-5 = 4 
 opib-uid-5 = 6
 
 
