@@ -1,0 +1,3 @@
+This is a forked repository. Have a look at
+        "nickpack's idroid-openiboot wiki":/nickpack/idroid-openiboot
+        for more information.
