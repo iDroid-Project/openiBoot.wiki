@@ -1,0 +1,34 @@
+
+UID - Universal ID. This is _never_ changes. It is unique to a distro and is expansible for new distros. Current options are: 0 - Unknown/Undefined/Other, 1 - iOS, 2 - Console, 3 - iDroid, 4 - iX
+
+UID matching is done with the theme file, thus it doesn't matter what order images are in in the menutheme.bin as each will be tagged with a UID. If a UID can't be matched a generic OtherOS image is picked with UID 0. UID 0 can be used for as many options as needed. Initially iX will probably load this for example.
+
+Type - Specifies how oib should handle the boot option, current options are: chainload - chainloads an img3 file, mainly used for loading iBoot for iOS booting. linux - loads kernel and ramdisk to boot linux. console - loads openiboot console.
+
+Sample configuration file:
+
+opib-default-os = 0
+opib-menu-timeout = 10000
+opib-options = 4
+
+opib-1-title = iOS
+opib-1-type = chainload
+opib-1-uid = 1
+
+opib-2-title = iDroid
+opib-2-type = linux
+opib-2-uid = 3
+opib-2-kernel = /iDroid/zImage
+opib-2-ramdisk = /iDroid/android.img.gz
+opib-2-flags = console=tty root=/dev/ram0 init=/init rw
+
+opib-3-title = iX
+opib-3-type = linux
+opib-3-uid = 4
+opib-3-kernel = /iX/zImage
+opib-3-ramdisk = /iX/initrd.img.gz
+opib-3-flags = console=tty root=/dev/ram0 init=/init rw
+
+opib-4-title = Console
+opib-4-type = console
+opib-4-uid = 2
