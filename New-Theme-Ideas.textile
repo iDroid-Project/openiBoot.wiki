@@ -3,4 +3,4 @@ I am going to work on some new theme concepts shortly, they will be posted here 
 320x480 are the screen dimensions for anyone else who wishes to chirp in.
 
 First draft of first idea: 
-!http://idroid.nickpack.com/openiBoot/theme-mockups/oib.png! !http://idroid.nickpack.com/openiBoot/theme-mockups/oib-nogloss.png! !http://idroid.nickpack.com/openiBoot/theme-mockups/oib-somegloss.png!
+!http://idroid.nickpack.com/openiBoot/theme-mockups/oib-somegloss.png! !http://idroid.nickpack.com/openiBoot/theme-mockups/oib.png! !http://idroid.nickpack.com/openiBoot/theme-mockups/oib-nogloss.png! 
