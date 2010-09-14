@@ -35,3 +35,7 @@ opib-3-flags = console=tty root=/dev/ram0 init=/init rw
 opib-4-title = Console
 opib-4-type = console
 opib-4-uid = 2
+
+
+
+NOTES: IF the user hides console then breaks everything what happens? Load another img3 with console.. or better solution add failsafe so holding home button on boot launches oib straight into console for recovery.
