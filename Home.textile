@@ -1,3 +1,3 @@
-This is a forked repository. Have a look at
-        "nickpack's idroid-openiboot wiki":/nickpack/idroid-openiboot
-        for more information.
+h1. iDroid Project openiBoot
+
+If you want something to do, pick up something from the [[ToDo]] list...
