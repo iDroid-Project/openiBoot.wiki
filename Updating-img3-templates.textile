@@ -1,0 +1,1 @@
+get ibec file from firmware/dfu, cut out all data in the DATA segment, add the same text as in the other img3 by planetbeing, and change segment size and file size
