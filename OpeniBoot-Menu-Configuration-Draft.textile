@@ -4,6 +4,10 @@ UID matching is done with the theme file, thus it doesn't matter what order imag
 
 Type - Specifies how oib should handle the boot option, current options are: chainload - chainloads an img3 file, mainly used for loading iBoot for iOS booting. linux - loads kernel and ramdisk to boot linux. console - loads openiboot console.
 
+#define CHAINLOAD 1
+#define CONSOLE 2
+#define LINUX 3
+
 Title - Allows user to name things what they like especially useful for say a debug mode of one OS
 
 img3image - If chainloading it specifies the Magic fourcCC for the image to be chainloaded
