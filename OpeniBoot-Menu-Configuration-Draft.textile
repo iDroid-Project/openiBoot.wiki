@@ -17,38 +17,34 @@ opib-options - Sets total so menu_setup knows how many options to allocate then 
 
 Sample configuration file:
 
-opib-default-os = 1
-opib-menu-timeout = 10000
-opib-options = 5
+```text
+# OpeniBoot menu.lst - Default
 
-opib-title-1 = iOS
-opib-type-1 = 1
-opib-uid-1 = 1
-opib-img3image-1 = ibox
+default 0
+timeout 10
 
-opib-title-2 = iDroid
-opib-type-2 = 3
-opib-uid-2 = 3
-opib-kernel-2 = /iDroid/zImage
-opib-ramdisk-2 = /iDroid/android.img.gz
-opib-flags-2 = console=tty root=/dev/ram0 init=/init rw
+title iOS
+uid 2
+type 1
+chainload ibox
 
-opib-title-3 = iX
-opib-type-3 = 3
-opib-uid-3 = 4
-opib-kernel-3 = /iX/zImage
-opib-ramdisk-3 = /iX/initrd.img.gz
-opib-flags-3 = console=tty root=/dev/ram0 init=/init rw
+title Android
+uid 3
+type 3
+console tty
+root /dev/ram0
+init /init rw
 
-opib-title-4 = Console
-opib-type-4 = 2
-opib-uid-4 = 2
+title iX
+uid 4
+type 3
+console tty
+root /dev/ram0
+init /init rw
 
-opib-title-5 = Power Off
-opib-type-5 = 4 
-opib-uid-5 = 6
-
-
-
+title Console
+uid 1
+type 2
+```
 
 NOTES: IF the user hides console then breaks everything what happens? Load another img3 with console.. or better solution add failsafe so holding home button on boot launches oib straight into console for recovery.
