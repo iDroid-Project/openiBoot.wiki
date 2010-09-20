@@ -1,19 +1,25 @@
-UID - Universal ID. This _never_ changes. It is unique to a distro and is expansible for new distros. Current options are: 0 - Unknown/Undefined/Other, 1 - Console, 2 - iOS, 3 - iDroid, 4 - iX (Ubuntu port), 5 - iGo (Gentoo port), ?? - Fedora port
+*UID (Universal ID):* This _never_ changes. It is unique to a distro and is expansible for new distros.
+Current options are:
+* 0 - Unknown/Undefined/Other
+* 1 - Console
+* 2 - iOS
+* 3 - iDroid
+* 4 - iX (Ubuntu port)
+* 5 - iGo (Gentoo port)
+* ?? - Fedora port
 
 UID matching is done with the theme file, thus it doesn't matter what order images are in in the menutheme.bin as each will be tagged with a UID. If a UID can't be matched a generic OtherOS image is picked with UID 0. UID 0 can be used for as many options as needed. Initially iX will probably load this for example.
 
-Type - Specifies how oib should handle the boot option, current options are: chainload - chainloads an img3 file, mainly used for loading iBoot for iOS booting. linux - loads kernel and ramdisk to boot linux. console - loads openiboot console.
+*Type:* Specifies how oib should handle the boot option, current options are: chainload - chainloads an img3 file, mainly used for loading iBoot for iOS booting. linux - loads kernel and ramdisk to boot linux. console - loads openiboot console.
 
 #define CHAINLOAD 1
 #define CONSOLE 2
 #define LINUX 3
 #define POWEROFF 4
 
-Title - Allows user to name things what they like especially useful for say a debug mode of one OS
+*Title:* Allows user to name things what they like especially useful for say a debug mode of one OS
 
-img3image - If chainloading it specifies the Magic fourcCC for the image to be chainloaded
-
-opib-options - Sets total so menu_setup knows how many options to allocate then scan the nvram for
+*Chainload:* Sets img3 magic tag that should be loaded
 
 Sample configuration file:
 
