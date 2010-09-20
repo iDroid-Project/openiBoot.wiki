@@ -10,12 +10,7 @@ Current options are:
 
 UID matching is done with the theme file, thus it doesn't matter what order images are in in the menutheme.bin as each will be tagged with a UID. If a UID can't be matched a generic OtherOS image is picked with UID 0. UID 0 can be used for as many options as needed. Initially iX will probably load this for example.
 
-*Type:* Specifies how oib should handle the boot option, current options are: chainload - chainloads an img3 file, mainly used for loading iBoot for iOS booting. linux - loads kernel and ramdisk to boot linux. console - loads openiboot console.
-
-#define CHAINLOAD 1
-#define CONSOLE 2
-#define LINUX 3
-#define POWEROFF 4
+*Type:* Inferred by chainload, console or kernel
 
 *Title:* Allows user to name things what they like especially useful for say a debug mode of one OS
 
@@ -31,26 +26,16 @@ timeout 10
 
 title iOS
 uid 2
-type 1
 chainload ibox
 
 title Android
 uid 3
-type 3
-console tty
-root /dev/ram0
-init /init rw
-
-title iX
-uid 4
-type 3
-console tty
-root /dev/ram0
-init /init rw
+initrd (hd0,2)/idroid/android.img.gz
+kernel (hd0,2)/idroid/zImage root=/dev/ram0 console=tty init=/init rw
 
 title Console
 uid 1
-type 2
+console
 ```
 
 NOTES: IF the user hides console then breaks everything what happens? Load another img3 with console.. or better solution add failsafe so holding home button on boot launches oib straight into console for recovery.
