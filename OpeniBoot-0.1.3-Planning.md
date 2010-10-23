@@ -19,9 +19,11 @@ Include ricky26's changes?
 **Technical**
 
 Versioning:
+
 * Path: ```/openiboot```
 * Contents: ```0.1.3``` (String terminated by EOF, format: text)
 
 QuickBooting:
+
 * Default OS: ```opib-default-os``` - Values from 1 to 3 indicate iOS, Android and Console respectively
 * Temp OS: ```opib-temp-os``` - Values same as above. 0 indicates disabled.
