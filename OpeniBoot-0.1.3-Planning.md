@@ -6,6 +6,12 @@ The solution: Instead of an NVRAM based system. During an install process via ei
 
 A (wanted) side effect of this is that the old scheme for detecting OpeniBoot versioning will be removed and *all* users will be prompted to do what will appear to be a fresh install of OpeniBoot. This ensures everyone is brought up to the latest (0.1.3 at time of writing) version of OpeniBoot and should eradicate most of the old NVRAM based OpeniBoot userbase. Future upgrades will be aware of version 0.1.3+ and appear to the user as an upgrade accordingly. (Upgrade here is purely cosmetic as the upgrade procedure is the same as a fresh install).
 
+**Other NVRAM changes**
+
+The way QuickBooting works currently is flawed. Comparing temp-os to default-os is a poor way of doing things and will cause problems when OpeniBoot 0.2 comes along. As such opib-default-os will be given a new set of values, starting at 1. This means when opib-temp-os is set to 0 it is disabled. Values of 1+ will match a boot option indicating a one time boot should occur. There were other reasons for this but I forget them for now.
+
+A side-effect of this will be that fresh OpeniBoot installs from Bootlace/OpeniBoot will set a default set of values for timeout, default OS etc. Upgrades will preserve previous user settings.
+
 **Other Changes**
 
 Include ricky26's changes?
