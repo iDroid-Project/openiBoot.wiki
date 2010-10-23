@@ -9,3 +9,7 @@ A (wanted) side effect of this is that the old scheme for detecting OpeniBoot ve
 **Other Changes**
 
 Include ricky26's changes?
+
+**Technical**
+
+* Path: ```text /openiboot```
