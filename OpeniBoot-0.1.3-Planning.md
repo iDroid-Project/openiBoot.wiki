@@ -12,4 +12,5 @@ Include ricky26's changes?
 
 **Technical**
 
-* Path: ```text /openiboot```
+* Path: ```/openiboot```
+* Contents: ```0.1.3``` (String terminated by EOF, format: text)
