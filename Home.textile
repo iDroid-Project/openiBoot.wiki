@@ -1,3 +1,0 @@
-h1. iDroid Project openiBoot
-
-Please see http://dev.idroidproject.org/projects/openiboot for more info, to report issues and request features
