@@ -4,7 +4,7 @@
 
 `sudo toolchain/build-toolchain.sh make`
 	
-Wait, for a long time, as the toolchain is compiled.
+Wait, for a long time, as the toolchain is compiled. Note that your temp partition must not be set to noexec, as binutils runs its configure script from the temp directory.
 
 **Initialise Submodules**
 `git submodule init`
@@ -15,7 +15,7 @@ Wait, for a long time, as the toolchain is compiled.
 To run openiboot from recovery mode (a.k.a iboot), you’ll need to create an img3 image.
 To run openiboot from DFU mode, you'll need to create a bin.
 
-You will need a system capable of running x86 Linux binaries (Build requires scons, libssl, libpng, libcurl, libusb, libreadline and pthread). 
+You will need a system capable of running x86 Linux binaries (Build requires scons, libssl, libpng, libcurl, libusb, libreadline and pthread).
 
 Change into the openiboot subfolder
 
