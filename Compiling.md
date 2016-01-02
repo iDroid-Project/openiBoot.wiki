@@ -5,6 +5,7 @@ In this step, you will an ARM toolchain. This only needs to be done once - once 
 
 Open up a terminal and run the following commands:
 
+    sudo apt-get install texinfo
     git clone git://github.com/iDroid-Project/OpeniBoot-Toolchain.git
     cd OpeniBoot-Toolchain
     sudo bash build-toolchain.sh make
