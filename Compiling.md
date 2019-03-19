@@ -30,7 +30,7 @@ To run openiboot from DFU mode, you'll need to create a bin.
 
 You will need a system capable of running x86 Linux binaries (Build requires scons, libssl, libpng, libcurl, libusb, libreadline and pthread).
 
-For example, if you are on Ubuntu, the command would be `sudo apt-get install scons libssl-dev libpng-dev libcurl4-openssl-dev libusb-dev libreadline-dev`. (TODO: find out what package provides `pthread`.)
+For example, if you are on Ubuntu, the command would be `sudo apt-get install scons libssl-dev libpng-dev libcurl4-openssl-dev libusb-1.0-0-dev libreadline-dev libpthread-stubs0-dev g++`.
 
 To compile OpeniBoot, first run `cd openiBoot` in your terminal. Then, run one of the following commands.
 
